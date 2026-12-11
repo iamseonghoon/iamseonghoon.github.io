@@ -1,5 +1,5 @@
 {% if include.type == 'conference' %}
-In Proceedings of {{ include.proceedings | default: include.abbr }} {{ include.year }}{% if include.name contains '(to appear)' %} (to appear){% endif %}{% if include.acceptance_rate %} (Acceptance rate: {{ include.acceptance_rate }}){% endif %}
+In Proceedings of {{ include.proceedings | default: include.abbr }} {{ include.year }}{% if include.name contains '(to appear)' %} (to appear){% endif %}
 {% else %}
 {{ include.name }}
 {% endif %}

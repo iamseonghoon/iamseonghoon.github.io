@@ -29,16 +29,29 @@
 full:
   - year: 2027
     papers:
+      - title: "DRL-Driven Traffic-Aware MU-MIMO Scheduling for Immersive Video over Open RAN"
+        areas: ["Mobile immersive computing"]
+        authors: "Jiongyu Dai, Seonghoon Park, Haining Wang, and Lingjia Liu"
+        venue: "IEEE INFOCOM 2027 - IEEE Conference on Computer Communications"
+        abbr: "INFOCOM"
+        type: conference
+        proceedings: "IEEE INFOCOM"
       - title: "Marionette: Mobile-to-Mobile Live 3D Telepresence via Animatable Gaussian Avatars"
+        slug: marionette
+        areas: ["Mobile immersive computing", "On-device 3DGS"]
+        hardware: ["Mobile CPU/GPU/NPU"]
         authors: "Gunjoong Kim*, Hyejin Park*, Seonghoon Park, Jeho Lee, and Hojung Cha"
         venue: "The 2027 ACM/IEEE International Conference on Embedded Artifical Intelligence and Sensing Systems"
         abbr: "SenSys"
         type: conference
         proceedings: "ACM/IEEE SenSys"
+        thumbnail: "assets/img/publications/2027-sensys-marionette.png"
 
   - year: 2026
     papers:
       - title: "DynaStitch: Dynamic ViT Inference via Neural Stitching for Resource-Constrained Edge Devices"
+        areas: ["On-device AI (ViT)"]
+        hardware: ["Edge CPU", "Edge GPU"]
         authors: "Jiwon Kim, Luca Mottola, Jeho Lee, Seonghoon Park, Hojung Cha, and Thiemo Voigt"
         types: [conference, journal]
         venues:
@@ -47,11 +60,14 @@ full:
             name: "The 26th IEEE/ACM International Conference on Embedded Software (to appear)"
             proceedings: "IEEE/ACM EMSOFT"
           - type: journal
-            abbr: "TECS"
-            name: "ACM Transactions on Embedded Computing Systems (to appear)"
+            abbr: "TCAD"
+            name: "IEEE Transactions on Computer-Aided Design of Integrated Circuits and Systems (to appear)"
         acceptance_rate: "26.6%"
 
       - title: "viNPU: Optimizing Vision Transformer Inference on Mobile NPUs"
+        slug: vinpu
+        areas: ["On-device AI (ViT)"]
+        hardware: ["Mobile NPU"]
         authors: "Jeho Lee, Gunjoong Kim, Chanyoung Jung, Jaehee Kim, Seonghoon Park, and Hojung Cha"
         venue: "The 21st European Conference on Computer Systems"
         abbr: "EuroSys"
@@ -62,6 +78,8 @@ full:
         thumbnail: "assets/img/publications/2026-eurosys-vinpu.png"
 
       - title: "3DGS on Your Phone: Towards Fully Immersive Mobile Volumetric Video Streaming"
+        areas: ["Mobile immersive computing", "On-device 3DGS"]
+        hardware: ["Mobile CPU/GPU/NPU"]
         authors: "Gunjoong Kim*, Seonghoon Park*, Jeho Lee, Chanyoung Jung, Hyungchol Jun, and Hojung Cha"
         venue: "GetMobile: Mobile Computing and Communications, Vol. 30, No. 1"
         abbr: "GetMobile"
@@ -71,6 +89,8 @@ full:
         tags: ["Invited Research Highlight"]
 
       - title: "VFM in Your Hands: Optimizing Real-Time Scene Understanding for Mobile Augmented Reality"
+        areas: ["On-device AI (ViT)"]
+        hardware: ["Mobile CPU/GPU/NPU"]
         authors: "Jeho Lee*, Chanyoung Jung*, Gunjoong Kim, Jiwon Kim, Seonghoon Park, and Hojung Cha"
         venue: "GetMobile: Mobile Computing and Communications, Vol. 29, No. 4"
         abbr: "GetMobile"
@@ -82,6 +102,9 @@ full:
   - year: 2025
     papers:
       - title: "EOS: Energy-Optimized Super-Resolution on Mobile Devices for Live 360-Degree Videos"
+        slug: eos
+        areas: ["Mobile immersive computing", "On-device AI (CNN)", "Energy management"]
+        hardware: ["Mobile GPU"]
         authors: "Seonghoon Park, Minchan Kim, Hyejin Park, Jeho Lee, Jiwon Kim, and Hojung Cha"
         venue: "The 31st Annual International Conference on Mobile Computing and Networking"
         abbr: "MobiCom"
@@ -93,6 +116,9 @@ full:
         video: "https://youtu.be/U9J5Cax3eL0"
 
       - title: "Vega: Fully Immersive Mobile Volumetric Video Streaming with 3D Gaussian Splatting"
+        slug: vega
+        areas: ["Mobile immersive computing", "On-device 3DGS"]
+        hardware: ["Mobile CPU/GPU/NPU"]
         authors: "Gunjoong Kim*, Seonghoon Park*, Jeho Lee, Chanyoung Jung, Hyungchol Jun, and Hojung Cha"
         venue: "The 31st Annual International Conference on Mobile Computing and Networking"
         abbr: "MobiCom"
@@ -104,6 +130,8 @@ full:
         video: "https://youtu.be/rLd3ajRILws"
 
       - title: "Duration-Aware Sound Event Detection on Ultra-Low-Power Sensor Devices"
+        areas: ["On-device AI (SED)", "Energy management"]
+        hardware: ["Ultra-low-power MCU"]
         authors: "Seonghoon Park, Junick Ahn, Daeyong Kim, and Hojung Cha"
         venue: "ACM Transactions on Embedded Computing Systems, Vol. 24, No. 6"
         abbr: "TECS"
@@ -112,6 +140,9 @@ full:
         pdf: "https://dl.acm.org/doi/10.1145/3761806"
 
       - title: "Ember: Task Wakeup Sequence–Based Energy Optimization for Mobile Web Browsing"
+        slug: ember
+        areas: ["Energy management", "ML for systems"]
+        hardware: ["Mobile CPU"]
         authors: "Seonghoon Park, Jiwon Kim, Jeho Lee, and Hojung Cha"
         types: [conference, journal]
         venues:
@@ -127,6 +158,9 @@ full:
         pdf: "https://dl.acm.org/doi/10.1145/3757918"
 
       - title: "ARIA: Optimizing Vision Foundation Model Inference on Heterogeneous Mobile Processors for Augmented Reality"
+        slug: aria
+        areas: ["On-device AI (ViT)"]
+        hardware: ["Mobile CPU/GPU/NPU"]
         authors: "Chanyoung Jung*, Jeho Lee*, Gunjoong Kim, Jiwon Kim, Seonghoon Park, and Hojung Cha"
         venue: "The 23rd Annual International Conference on Mobile Systems, Applications and Services"
         abbr: "MobiSys"
@@ -141,6 +175,8 @@ full:
   - year: 2024
     papers:
       - title: "Vulture: Cross-Device Web Experience with Fine-Grained Graphical User Interface Distribution"
+        slug: vulture
+        areas: ["Cross-device computing"]
         authors: "Seonghoon Park, Jiwon Kim, Jeho Lee, and Hojung Cha"
         venue: "IEEE INFOCOM 2024 - IEEE Conference on Computer Communications"
         abbr: "INFOCOM"
@@ -154,6 +190,9 @@ full:
   - year: 2023
     papers:
       - title: "OmniLive: Super-Resolution Enhanced 360° Video Live Streaming for Mobile Devices"
+        slug: omnilive
+        areas: ["Mobile immersive computing", "On-device AI (CNN)"]
+        hardware: ["Mobile GPU"]
         authors: "Seonghoon Park*, Yeonwoo Cho*, Hyungchol Jun, Jeho Lee, and Hojung Cha"
         venue: "The 21st Annual International Conference on Mobile Systems, Applications and Services"
         abbr: "MobiSys"
@@ -165,6 +204,8 @@ full:
         teaser: "https://youtu.be/GfY0s3xcvb4"
 
       - title: "Crow API: Cross-device I/O Sharing in Web Applications"
+        slug: crow-api
+        areas: ["Cross-device computing"]
         authors: "Seonghoon Park, Jeho Lee, and Hojung Cha"
         venue: "IEEE INFOCOM 2023 - IEEE Conference on Computer Communications"
         abbr: "INFOCOM"
@@ -177,6 +218,8 @@ full:
   - year: 2022
     papers:
       - title: "Optimizing Energy Consumption of Mobile Games"
+        areas: ["Energy management"]
+        hardware: ["Mobile CPU"]
         authors: "Yonghun Choi, Seonghoon Park, Seunghyeok Jeon, Rhan Ha, and Hojung Cha"
         venue: "IEEE Transactions on Mobile Computing, Vol. 21, No. 10"
         abbr: "TMC"
@@ -186,6 +229,7 @@ full:
   - year: 2021
     papers:
       - title: "WebMythBusters: An In-depth Study of Mobile Web Experience"
+        areas: ["Cross-device computing"]
         authors: "Seonghoon Park, Yonghun Choi, and Hojung Cha"
         venue: "IEEE INFOCOM 2021 - IEEE Conference on Computer Communications"
         abbr: "INFOCOM"
@@ -195,6 +239,8 @@ full:
         pdf: "https://ieeexplore.ieee.org/document/9488671"
 
       - title: "GAZEL: Runtime Gaze Tracking for Smartphones"
+        areas: ["On-device AI (CNN)"]
+        hardware: ["Mobile CPU"]
         authors: "Joonbeom Park, Seonghoon Park, and Hojung Cha"
         venue: "2021 IEEE International Conference on Pervasive Computing and Communications"
         abbr: "PerCom"
@@ -206,6 +252,8 @@ full:
   - year: 2019
     papers:
       - title: "Optimizing Energy Efficiency of Browsers in Energy-Aware Scheduling-Enabled Mobile Devices"
+        areas: ["Energy management", "ML for systems"]
+        hardware: ["Mobile CPU"]
         authors: "Yonghun Choi, Seonghoon Park, and Hojung Cha"
         venue: "The 25th Annual International Conference on Mobile Computing and Networking"
         abbr: "MobiCom"
@@ -216,6 +264,8 @@ full:
         video: "https://youtu.be/Kln7XbRSBX8"
 
       - title: "Graphics-Aware Power Governing for Mobile Devices"
+        areas: ["Energy management"]
+        hardware: ["Mobile CPU/GPU"]
         authors: "Yonghun Choi, Seonghoon Park, and Hojung Cha"
         venue: "The 17th Annual International Conference on Mobile Systems, Applications and Services"
         abbr: "MobiSys"
@@ -224,3 +274,4 @@ full:
         acceptance_rate: "22.7%"
         pdf: "https://dl.acm.org/doi/10.1145/3307334.3326075"
         video: "https://youtu.be/zUNttnaj5eY"
+
